@@ -1,0 +1,10 @@
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\config\CorsConfig.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\controller\ApiExceptionHandler.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\controller\FacultyAssistController.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\dto\CreateLeaveRequest.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\FacultyAssistApplication.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\model\Faculty.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\model\LeaveRequest.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\model\Substitution.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\model\TimetableEntry.java
+C:\Users\farha\Desktop\FacultyAssist\backend\src\main\java\com\facultyassist\service\FacultyAssistService.java
